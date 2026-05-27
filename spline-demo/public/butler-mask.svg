@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <filter id="neon-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur1" />
+      <feGaussianBlur stdDeviation="8" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#neon-glow)" fill="none" stroke="#00E5FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+    <path d="M 400,920 L 315,890 L 235,810 L 175,700 L 155,560 L 140,360 L 195,140 L 215,335 L 400,255 L 585,335 L 605,140 L 660,360 L 645,560 L 625,700 L 565,810 L 485,890 Z" />
+    
+    <path d="M 400,255 L 400,435 M 400,255 L 415,285 L 400,435 M 400,255 L 385,285 L 400,435" />
+    <path d="M 195,140 L 315,285 L 400,255 L 485,285 L 605,140" />
+    <path d="M 315,285 L 400,320 L 485,285 M 400,320 L 400,435" />
+    <path d="M 215,335 L 315,285 L 315,435 L 400,435 L 485,435 L 485,285 L 585,335" />
+    <path d="M 140,360 L 260,390 L 315,285 M 660,360 L 540,390 L 485,285" />
+    
+    <path d="M 260,390 L 315,435 L 400,490 L 485,435 L 540,390" />
+    <path d="M 260,390 L 400,490 L 540,390" />
+    <path d="M 140,360 L 205,485 L 260,390 M 660,360 L 595,485 L 540,390" />
+    <path d="M 205,485 L 315,435 L 360,545 L 400,490 L 440,545 L 485,435 L 595,485" />
+    <path d="M 360,545 L 400,600 L 440,545 M 400,490 L 400,600" />
+
+    <path d="M 215,660 L 325,710 L 375,670 L 290,630 Z" />
+    <path d="M 205,485 L 290,630 L 315,435 M 205,485 L 215,660 L 155,560" />
+    <path d="M 215,660 L 245,745 L 325,710 M 290,630 L 360,545 L 375,670" />
+    <path d="M 585,660 L 475,710 L 425,670 L 510,630 Z" />
+    <path d="M 595,485 L 510,630 L 485,435 M 595,485 L 585,660 L 645,560" />
+    <path d="M 585,660 L 555,745 L 475,710 M 510,630 L 440,545 L 425,670" />
+
+    <path d="M 360,545 L 375,615 L 400,600 L 425,615 L 440,545" />
+    <path d="M 375,615 L 400,670 L 425,615 M 400,600 L 400,670" />
+    <path d="M 375,670 L 400,670 L 425,670" />
+
+    <path d="M 155,560 L 175,700 L 245,745 L 235,810 L 315,815 L 315,890 M 645,560 L 625,700 L 555,745 L 565,810 L 485,815 L 485,890" />
+    <path d="M 245,745 L 315,815 L 400,875 L 485,815 L 555,745" />
+    <path d="M 315,815 L 315,890 L 400,920 L 485,890 L 485,815" />
+    
+    <path d="M 325,710 L 315,815 M 475,710 L 485,815" />
+    <path d="M 375,670 L 350,760 L 400,875 L 450,760 L 425,670" />
+    <path d="M 400,670 L 400,875" />
+    <path d="M 350,760 L 400,740 L 450,760 M 400,740 L 400,670" />
+    <path d="M 325,710 L 350,760 M 475,710 L 450,760" />
+
+    <path d="M 140,360 L 215,335 M 660,360 L 585,335" />
+    <path d="M 175,700 L 215,660 M 625,700 L 585,660" />
+  </g>
+
+  <g filter="url(#neon-glow)" fill="#B2F7FF" stroke="#00E5FF" stroke-width="2" opacity="1">
+    <polygon points="215,660 290,630 375,670 325,710" />
+    <polygon points="585,660 510,630 425,670 475,710" />
+  </g>
+
+  <g fill="#B2F7FF" filter="url(#neon-glow)">
+    <circle cx="400" cy="255" r="5" /><circle cx="195" cy="140" r="4" /><circle cx="605" cy="140" r="4" />
+    <circle cx="315" cy="285" r="4" /><circle cx="485" cy="285" r="4" /><circle cx="400" cy="320" r="4" />
+    <circle cx="215" cy="335" r="4" /><circle cx="585" cy="335" r="4" /><circle cx="140" cy="360" r="4" />
+    <circle cx="660" cy="360" r="4" /><circle cx="260" cy="390" r="4" /><circle cx="540" cy="390" r="4" />
+    <circle cx="315" cy="435" r="4" /><circle cx="485" cy="435" r="4" /><circle cx="400" cy="490" r="4" />
+    <circle cx="205" cy="485" r="4" /><circle cx="595" cy="485" r="4" /><circle cx="360" cy="545" r="4" />
+    <circle cx="440" cy="545" r="4" /><circle cx="400" cy="600" r="4" /><circle cx="375" cy="615" r="4" />
+    <circle cx="425" cy="615" r="4" /><circle cx="290" cy="630" r="3.5" /><circle cx="510" cy="630" r="3.5" />
+    <circle cx="215" cy="660" r="3.5" /><circle cx="585" cy="660" r="3.5" /><circle cx="375" cy="670" r="3.5" />
+    <circle cx="425" cy="670" r="3.5" /><circle cx="400" cy="670" r="4" /><circle cx="325" cy="710" r="3.5" />
+    <circle cx="475" cy="710" r="3.5" /><circle cx="245" cy="745" r="4" /><circle cx="555" cy="745" r="4" />
+    <circle cx="350" cy="760" r="3.5" /><circle cx="450" cy="760" r="3.5" /><circle cx="400" cy="740" r="3.5" />
+    <circle cx="235" cy="810" r="4" /><circle cx="565" cy="810" r="4" /><circle cx="315" cy="815" r="4" />
+    <circle cx="485" cy="815" r="4" /><circle cx="400" cy="875" r="4" /><circle cx="315" cy="890" r="4" />
+    <circle cx="485" cy="890" r="4" /><circle cx="400" cy="920" r="5" />
+  </g>
+</svg>
